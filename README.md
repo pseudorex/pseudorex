@@ -10,7 +10,7 @@ Building high-performance APIs with intelligent caching, rate limiting, and real
   <a href="https://www.linkedin.com/in/asmitgpt" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-asmitgpt-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:asmit.important@gmail.com">
+  <a href="mailto:asmitgupta309@gmail.com">
     <img src="https://img.shields.io/badge/Email-asmit.important-EA4335?style=flat&logo=gmail&logoColor=white"/>
   </a>
 </p>
